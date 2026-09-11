@@ -106,5 +106,7 @@ def update_dashboard(selected_state):
 
 import os
 
+import utils.transport
+import utils.session
 if __name__ == '__main__':
     app.run(debug=False, host='0.0.0.0', port=int(os.environ.get('PORT', 8050)))
